@@ -1,0 +1,8 @@
+[
+  {"nom": "Jean", "enfants": ["Marie", "Paul"]},
+  {"nom": "Marie", "enfants": ["Lucas", "Emma"]},
+  {"nom": "Paul", "enfants": ["Nina"]},
+  {"nom": "Lucas", "enfants": []},
+  {"nom": "Emma", "enfants": []},
+  {"nom": "Nina", "enfants": []}
+]
